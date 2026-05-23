@@ -1,0 +1,12 @@
+gradio>=4.0.0
+langchain
+langchain-google-genai
+chromadb
+scikit-learn
+beautifulsoup4
+requests
+pypdf
+python-docx
+numpy
+google-generativeai
+python-dotenv
